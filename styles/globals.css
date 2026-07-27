@@ -1,6 +1,11 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-dark-primary: #0a0a0a;
+  --color-light-primary: #ffffff;
+  --color-light-text: #f5f5f5;
+  --color-brand-green: #10b981;
+}
 
 @layer base {
   body {

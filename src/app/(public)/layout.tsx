@@ -1,6 +1,4 @@
 import "../../../styles/globals.css";
-import Layout from "../../components/Layout";
-import Provider from "../../contexts/Session/Provider";
 
 export const metadata = {
   title: "Porão Geek",
@@ -15,9 +13,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <body>
-        <Provider>
-          <Layout>{children}</Layout>
-        </Provider>
+        {children}
       </body>
     </html>
   );
