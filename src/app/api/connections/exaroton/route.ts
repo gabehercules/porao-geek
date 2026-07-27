@@ -2,10 +2,11 @@
 // apenas a pagina. Caso eu precise implementar novamente
 // apenas sera necessario chamar essa rota via fetch API e tratar a resposta no front-end
 
+import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 // import { URLSearchParams } from "url";
 
-export async function GET(request: Request, response: Response) {
+export async function GET(request: NextRequest) {
   // se for ativar, descomentar o codigo abaixo (e o import acima) e excluir a linha 13
 
   return NextResponse.json({ message: "Você não deveria estar aqui" });
